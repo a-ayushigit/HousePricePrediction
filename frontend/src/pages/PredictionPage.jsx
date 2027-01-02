@@ -195,25 +195,8 @@ const renderSelect = (name, label, options) => (
     return (
         <> <div className="min-h-screen bg-slate-50 text-slate-800">
 
-      {/* Navbar */}
+ 
 
-      <nav className="flex h-18.75 items-center justify-between bg-[#101d35] px-6 text-white md:px-[8%]">
-
-        <div className="flex items-center gap-3 text-2xl font-bold">
-
-          <House size={26} />
-
-          <span>
-            Estate<span className="text-emerald-400">IQ</span>
-          </span>
-
-        </div>
-
-        <span className="hidden text-sm text-slate-300 sm:block">
-          AI Powered Valuation
-        </span>
-
-      </nav>
 
 
       <main className="mx-auto max-w-6xl px-5 py-12 md:py-14">
@@ -514,13 +497,9 @@ const renderSelect = (name, label, options) => (
         </div>
 
 
-        {/* Footer */}
+      
 
-        <footer className="mt-12 text-center text-xs text-slate-400">
 
-          Built with React, FastAPI & Machine Learning
-
-        </footer>
 
       </main>
 
