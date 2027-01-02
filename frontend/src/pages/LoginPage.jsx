@@ -18,8 +18,11 @@ const LoginPage = () => {
         setError('');
         setLoading(true);
         try{
-            const data = await axios.post('auth/login', {email,password},{withCredentials:true} );
-            setUser(data);
+            const formData = new URLSearchParams();
+            formData.append("username",email);
+            formData.append("password", password);
+            const data = await axios.post('auth/token', formData,{withCredentials:true} );
+            // setUser(data);
             console.log(data);
             navigate("/");
         }

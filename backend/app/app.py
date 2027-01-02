@@ -1,5 +1,5 @@
 from fastapi import FastAPI
-from app.routes import prediction,users,get_predictions, register
+from app.routes import prediction,auth,get_predictions, register
 from fastapi.middleware.cors import CORSMiddleware
 from app.database import engine,Base
 
@@ -14,7 +14,7 @@ app.add_middleware(
 )
 
 app.include_router(prediction.router)
-# app.include_router(users.router)
+app.include_router(auth.router)
 app.include_router(register.router)
 app.include_router(get_predictions.router)
 Base.metadata.create_all(bind=engine)
